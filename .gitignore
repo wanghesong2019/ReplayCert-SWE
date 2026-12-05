@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+killtest_v2/
+*.json
+*.jsonl
+fig*.pdf
+*.aux
+*.out
+*.bbl
+*.blg

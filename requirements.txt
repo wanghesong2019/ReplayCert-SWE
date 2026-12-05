@@ -1,0 +1,10 @@
+litellm
+mini-swe-agent==2.4.6
+swebench
+numpy
+pandas
+scikit-learn
+datasets
+modelscope
+pyyaml
+jinja2
